@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Combined Arms | F-35A Demonstration Team</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101923;
+    color: #ffffff;
+}
+
+header {
+    background: #0a111a;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #293746;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+nav a {
+    color: #c6d2df;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.hero {
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero img {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    letter-spacing: 3px;
+}
+
+.hero p {
+    color: #91a6ba;
+    margin-top: 12px;
+    letter-spacing: 3px;
+}
+
+section {
+    padding: 55px 8%;
+}
+
+.section-title {
+    font-size: 25px;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #49647d;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.staff-grid,
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+}
+
+.staff-card,
+.partner-card {
+    background: #192735;
+    border: 1px solid #293e51;
+    padding: 22px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.staff-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.staff-card h3,
+.partner-card h3 {
+    margin-bottom: 8px;
+}
+
+.staff-card p,
+.partner-card p {
+    color: #9eb0c1;
+    font-size: 14px;
+}
+
+.partner-card a {
+    color: #a9c9e7;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0a111a;
+    color: #718496;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="assets/logo.png" class="logo" alt="Team logo">
+
+    <nav>
+        <a href="#staff">STAFF</a>
+        <a href="#partners">PARTNERS</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <img src="assets/logo.png" alt="Combined Arms logo">
+    <h1>COMBINED ARMS</h1>
+    <p>F-35A LIGHTNING II DEMONSTRATION TEAM</p>
+</div>
+
+<section id="staff">
+    <h2 class="section-title">OUR STAFF</h2>
+
+    <div class="staff-grid">
+
+        <div class="staff-card">
+            <img src="assets/staff-placeholder.png" alt="Staff member">
+            <h3>Staff Name</h3>
+            <p>Team Director</p>
+        </div>
+
+        <div class="staff-card">
+            <img src="assets/staff-placeholder.png" alt="Staff member">
+            <h3>Staff Name</h3>
+            <p>Position</p>
+        </div>
+
+        <div class="staff-card">
+            <img src="assets/staff-placeholder.png" alt="Staff member">
+            <h3>Staff Name</h3>
+            <p>Position</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="partners">
+    <h2 class="section-title">OUR PARTNERS</h2>
+
+    <div class="partner-grid">
+
+        <div class="partner-card">
+            <h3>Partner Name</h3>
+            <p>Supporting Partner</p>
+            <a href="#">Visit Website</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>COMBINED ARMS | F-35A LIGHTNING II DEMONSTRATION TEAM</p>
+</footer>
+
+</body>
+</html>
